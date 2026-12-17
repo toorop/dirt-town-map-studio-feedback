@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation & Dirt Town 0.2.0 Reference
+    url: https://dirttown.dppst.com/docs/
+    about: Check install paths, controls, and verified Dirt Town 0.2.0 engine rules.
+  - name: Launch Dirt Town Map Studio
+    url: https://dirttown.dppst.com/
+    about: Open the Real-World Map Generator or 3D Map Editor in your browser.

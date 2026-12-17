@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest a new tool, workflow improvement, or documentation topic.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - 3D Map Editor (/editor/)
+        - Real-World Map Generator (/generator/)
+        - Missions & Gameplay Tools
+        - Documentation (/docs/)
+        - General UX
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Describe your idea
+      description: What problem does it solve when building or playing custom Dirt Town maps?
+    validations:
+      required: true
