@@ -10,6 +10,7 @@ Welcome to the public bug tracker and feature request hub for **[Dirt Town Map S
 - **Real-World Map Generator:** https://dirttown.dppst.com/generator/
 - **3D Map Editor:** https://dirttown.dppst.com/editor/
 - **Documentation & 0.2.0 Reference:** https://dirttown.dppst.com/docs/
+- **Roadmap:** [what is planned, and ideas](ROADMAP.md)
 
 ## How to Submit Feedback
 
