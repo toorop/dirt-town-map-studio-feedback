@@ -16,4 +16,4 @@ Welcome to the public bug tracker and feature request hub for **[Dirt Town Map S
 
 1. Check [existing open issues](https://github.com/toorop/dirt-town-map-studio-feedback/issues) and add a :+1: reaction to upvote requests you care about.
 2. Open a **[Bug Report](https://github.com/toorop/dirt-town-map-studio-feedback/issues/new?template=bug_report.yml)** or **[Feature Request](https://github.com/toorop/dirt-town-map-studio-feedback/issues/new?template=feature_request.yml)**.
-3. No GitHub account? You can also share feedback in the opt-in **Unsupported Mods** forum on the official Skyturns Discord server.
+3. No GitHub account? You can also share feedback in the **Mapping** forum on the official Skyturns Discord server.
